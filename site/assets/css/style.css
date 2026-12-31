@@ -313,7 +313,7 @@ p { text-wrap: pretty; }
   inset: 0;
   z-index: 99;
   background: var(--ink-950);
-  padding: 7rem var(--gut) 2.5rem;
+  padding: 10rem var(--gut) 2.5rem;
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
@@ -625,8 +625,7 @@ p { text-wrap: pretty; }
 .split__media { position: relative; }
 .split__media img {
   width: 100%;
-  aspect-ratio: 5 / 4;
-  object-fit: cover;
+  height: auto;
   filter: saturate(0.85) contrast(1.04);
   border: 1px solid var(--line-soft);
 }
@@ -955,6 +954,14 @@ p { text-wrap: pretty; }
 .footer__col ul { list-style: none; padding: 0; display: flex; flex-direction: column; gap: 0.7rem; }
 .footer__col a, .footer__col li { color: var(--bone-3); font-size: 0.9rem; }
 .footer__col a:hover { color: var(--ochre-lit); }
+.footer__made {
+  padding-bottom: 1.25rem;
+  font-size: 0.76rem;
+  color: var(--bone-4);
+  letter-spacing: 0.04em;
+}
+.footer__made a { color: var(--ochre); }
+.footer__made a:hover { color: var(--ochre-lit); }
 .footer__bottom {
   border-top: 1px solid var(--line-soft);
   padding-block: 1.6rem;

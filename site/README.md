@@ -23,9 +23,10 @@ files for `[` to find them all, or find-and-replace the tokens below.
 
 Verify with: `grep -oh '\[[A-Z][A-Z ]*[A-Z]\]' *.html | sort | uniq -c`
 
-Already filled from the principals' supplied details: **Barry Porter** (earthworks, 25 years,
-45 machines), **Gerald N. Tchio** (demolition, asbestos, mould), the Gerald & Kate Holdings
-entity, the Calgary address and the phone number.
+Already filled from the principals' supplied details: **Barry Porter** (earthworks, 25 years),
+**Gerald N. Tchio** (demolition, mould remediation, foundation excavation), the Gerald & Kate
+Holdings entity, the Calgary address and the phone number. The company owns a John Deere 225D
+excavator and has access to other equipment on demand. No asbestos work.
 
 ### The quote form needs an email address
 
@@ -34,8 +35,7 @@ the form validates, then tells the visitor it isn't connected yet rather than op
 client pointed at an address that doesn't exist. That's deliberate.
 
 Once a real address is in, the form composes a formatted email and opens the visitor's mail
-client. **For submissions to arrive without a mail client, wire a real backend** — Formspree,
-Netlify Forms, or a Worker. See §4.
+client. The live form already uses `data-email="info@covenantearthworks.ca"`.
 
 ---
 
@@ -106,7 +106,6 @@ It's a thin rule plus a fainter one beneath it — the same idea as the mark in 
 **A real form backend.** Highest-value change. Anything that takes email works:
 
 - Formspree — paste the endpoint into a `fetch()` in `main.js`, replace the `mailto:` block
-- Netlify Forms — add `netlify` to the `<form>` tag and a hidden `form-name` input
 - Cloudflare Worker — you already have the account, this is a 20-line endpoint
 
 **Form tracking.** Nothing is currently recorded. If you wire a Worker endpoint, log the POST
@@ -177,14 +176,14 @@ Optimization (ChatGPT, Perplexity, AI Overviews, Copilot).
   `worksFor` back to the org), `GeneralContractor` with geo coordinates, `WebSite`, and
   `FAQPage`. Credentials are modelled as `hasCredential` with `recognizedBy`.
 - **`BreadcrumbList`** on all five interior pages.
-- **FAQ** — 10 questions in visible `<details>` elements on the homepage, mirrored exactly in
+- **FAQ** — 12 questions in visible `<details>` elements on the homepage, mirrored exactly in
   `FAQPage` schema. Native `<details>` means it works with JavaScript disabled.
 - **`llms.txt`** and **`llms-full.txt`** — the emerging standard for telling language models what a
   site is and how to cite it. `llms-full.txt` is a 10 KB plain-text extract of the whole site.
 - **`robots.txt`** explicitly allows GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot,
   Google-Extended, Applebot-Extended, CCBot and others. All content is server-rendered static HTML,
   so nothing is hidden behind JavaScript.
-- **Statistics** — 25 years, 20 + 5 split, 45 machines. The GEO research is consistent that
+- **Statistics** — 25 years, 20 + 5 split, John Deere 225D. The GEO research is consistent that
   quotable numbers and named credentials measurably increase the chance a model cites you. These
   came from the owner and are repeated identically on the site, in the schema and in `llms.txt` —
   contradiction between sources is the fastest way to lose trust with an answer engine.

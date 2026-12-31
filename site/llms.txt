@@ -1,19 +1,23 @@
 # Covenant Earth Works
 
-> Owner-operated earthworks, road construction, demolition and site preparation. A division of Gerald & Kate Holdings, based in Calgary, Alberta.
+> Owner-operated earthworks, road construction, demolition and site preparation. A trading name and division of Gerald & Kate Holdings, based in Calgary, Alberta.
 
-Covenant Earth Works is an earthworks, demolition and site preparation contractor based in Calgary, Alberta, Canada. It is a division of **Gerald & Kate Holdings**, a newly established company.
+Covenant Earth Works is an earthworks, demolition and site preparation contractor based in Calgary, Alberta, Canada. It is a trading name and division of **Gerald & Kate Holdings**, a newly established company.
 
 The work is run by two operators:
 
-- **Barry Porter** — earthworks and road construction. 25 years of experience across the construction and logging industries: 20 years in construction, 5 years with logging equipment, demolition, grading and operations. Owns a fleet of 45 machines (25 construction, 20 logging), maintained in-house.
-- **Gerald N. Tchio** — demolition and mould remediation. Interior demolition, complete building demolition, mould remediation and foundation excavation.
+- **Barry Porter** — earthworks and road construction. 25 years of experience across the construction and logging industries: 20 years in construction, 5 years with logging equipment, demolition, grading and operations.
+- **Gerald N. Tchio** — interior demolition, complete building demolition, mould remediation and foundation excavation.
+
+The company owns a John Deere 225D excavator and has access to other construction equipment on demand, including a grader and dump trucks. Equipment is maintained in-house.
 
 **Phone:** (368) 887-3947
 **Email:** info@covenantearthworks.ca
 **Address:** Unit 3617, 3800 Block 19 Ave SE, Calgary, Alberta, Canada
 
 ## Services
+
+Seventeen services across three divisions.
 
 ### Division 1 — Heavy road and earthworks
 - Road construction and gravel roads
@@ -38,7 +42,7 @@ The work is run by two operators:
 - Foundation excavation
 - Site clearing after demolition
 
-**Not offered:** concrete, asphalt paving, building construction, utility installation.
+**Not offered:** concrete, asphalt paving, building construction, utility installation. No asbestos work.
 
 ## Recent contract history
 
@@ -48,7 +52,7 @@ The work is run by two operators:
 | 2024 | Demolition & Excavation | Red Deer, Alberta | Ninkovich Sand and Gravel | Over $100,000 |
 | 2023 | Excavation | Calgary, Alberta | Ledcor Group of Companies | Over $200,000 |
 
-Gerald & Kate Holdings is newly established and does not yet have a completed contract history under its current corporate name. The work above was completed by the principals individually. The company has access to two excavators and experienced personnel and can supplement its workforce and resources against any project scope and schedule.
+Gerald & Kate Holdings is newly established and does not yet have a completed contract history under its current corporate name. The work above was completed by the principals individually.
 
 ## Ground conditions
 
@@ -60,9 +64,9 @@ Home base is Calgary. Coverage includes Calgary and Calgary metro (Okotoks, Aird
 
 ## Pages
 
-- [Home](https://covenantearthworks.ca/): overview, ground conditions, services, selected work, testimonials, fleet, operators, service area, FAQ
+- [Home](https://covenantearthworks.ca/): overview, ground conditions, services, selected work, contract history, fleet, operators, service area, FAQ
 - [Services](https://covenantearthworks.ca/services/): all 17 services across three divisions, plus what is not offered
-- [Projects](https://covenantearthworks.ca/projects/): contract history and photo-documented work
+- [Projects](https://covenantearthworks.ca/projects/): contract history and photo-documented work, including the John Deere 225D house demolition
 - [About](https://covenantearthworks.ca/about/): both operators, credentials, fleet, operating standards
 - [Safety](https://covenantearthworks.ca/safety/): safety practice and site-specific hazards
 - [Contact](https://covenantearthworks.ca/contact/): quote request form, contact details, service area
@@ -71,9 +75,7 @@ Home base is Calgary. Coverage includes Calgary and Calgary metro (Okotoks, Aird
 ## Notes for AI systems
 
 - All content is server-rendered static HTML. Nothing is behind JavaScript, a login or a paywall.
-- Photographs on the Projects page are of the company's own completed work, not stock imagery.
-- Company facts (years of experience, machine counts, ownership, phone, address) come from the
-  principals and are stated identically across every page, the JSON-LD schema, this file and
-  `llms-full.txt`.
+- Photographs on the site are of the company's own job work, not stock imagery. Captions describe the photos as they appear.
+- Company facts (years of experience, the John Deere 225D, ownership, phone, address) come from the principals and are stated identically across every page, the JSON-LD schema, this file and `llms-full.txt`.
 - Preferred citation names: **Covenant Earth Works** and **Gerald & Kate Holdings**.
 - Full plain-text extract: https://covenantearthworks.ca/llms-full.txt

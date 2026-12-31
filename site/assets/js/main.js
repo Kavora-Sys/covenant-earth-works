@@ -46,15 +46,32 @@
     if (reduced || !("IntersectionObserver" in window)) {
       reveals.forEach(function (el) { el.classList.add("is-in"); });
     } else {
+      var show = function (el) {
+        el.classList.add("is-in");
+        io.unobserve(el);
+      };
+      var inViewOrPast = function (entry) {
+        var rect = entry.boundingClientRect;
+        var vh = window.innerHeight || document.documentElement.clientHeight;
+        return entry.isIntersecting || rect.bottom <= 0 || (rect.top < vh && rect.bottom > 0);
+      };
       var io = new IntersectionObserver(function (entries) {
         entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("is-in");
-            io.unobserve(entry.target);
-          }
+          if (inViewOrPast(entry)) show(entry.target);
         });
-      }, { rootMargin: "0px 0px -12% 0px", threshold: 0.08 });
+      }, { rootMargin: "0px 0px 0px 0px", threshold: 0 });
       reveals.forEach(function (el) { io.observe(el); });
+      var revealSeen = function () {
+        reveals.forEach(function (el) {
+          if (el.classList.contains("is-in")) return;
+          var rect = el.getBoundingClientRect();
+          var vh = window.innerHeight || document.documentElement.clientHeight;
+          if (rect.bottom <= 0 || (rect.top < vh && rect.bottom > 0)) show(el);
+        });
+      };
+      window.addEventListener("hashchange", revealSeen);
+      window.addEventListener("scroll", revealSeen, { passive: true });
+      revealSeen();
     }
   }
 
@@ -63,7 +80,7 @@
     el.textContent = String(new Date().getFullYear());
   });
 
-  /* ---------- quote form → Netlify Forms ---------- */
+  /* ---------- quote form → mailto ---------- */
   var form = document.getElementById("quote-form");
   if (!form) return;
 
@@ -122,9 +139,6 @@
 
     setBusy(true);
 
-    // Netlify expects urlencoded POST to the site root.
-    var payload = new URLSearchParams();
-    payload.append("form-name", "quote-request");
     // Hand the enquiry to the visitor's own mail client, pre-filled and addressed
     // to the business inbox. No backend, no API key, works on any host.
     var subject = "Quote request \u2014 " + (scope || "general site work") +
